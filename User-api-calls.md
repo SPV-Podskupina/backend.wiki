@@ -25,7 +25,10 @@
 
 ### In-depth Description of User API
 
+<a id="register" style="display:none;"></a>
+
 ---
+
 #### 1. **POST /register** 
 - **Function:** `userController.create()`
 - **Description:**
@@ -78,8 +81,9 @@
     }
     ```
 
----
+<a id="login" style="display:none;"></a>
 
+---
 #### 2. **POST /user/login**
 - **Function:** `userController.login()`
 - **Description:**
@@ -115,6 +119,8 @@
         "message": "Wrong username or password"
     }
     ```
+
+<a id="logout" style="display:none;"></a>
 
 ---
 
