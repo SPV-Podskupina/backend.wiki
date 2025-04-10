@@ -1,6 +1,6 @@
 # At a glance
 
-| **Function**         | **Description**    | **Middleware**   | **Parameters**            | **Implemented**        |
+| **Call**         | **Description**    | **Middleware**   | **Parameters**            | **Implemented**        |
 |----------------------|--------------------|------------------|---------------------------|------------------------|
 | [`register`](#register) | Create a new user  | `verifyAge`, `uniqueUsername` | `username`, `password`, `mail`, `photo` | 🛠️
 | [`login`](#login)    | Authenticate user  | None             | `username`, `password`    | 🛠️
