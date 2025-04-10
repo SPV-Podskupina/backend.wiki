@@ -6,6 +6,6 @@
  - [Cosmetic Model](https://github.com/SPV-Podskupina/backend/wiki/Cosmetic-Model)
 
 # [API calls](https://github.com/SPV-Podskupina/backend/wiki/API-Calls)
- - User API calls
+ - [User API calls](https://github.com/SPV-Podskupina/backend/wiki/User-api-calls)
  - Game API calls
  - Cosmetic API calls
