@@ -27,7 +27,7 @@
 
 ---
 
-#### 1. **POST /register**
+#### 1. **POST /register** {#register}
 - **Function:** `userController.create()`
 - **Description:**
     - This endpoint is responsible for creating a new user.
@@ -81,7 +81,7 @@
 
 ---
 
-#### 2. **POST /user/login**
+#### 2. **POST /user/login** {#login}
 - **Function:** `userController.login()`
 - **Description:**
     - This endpoint authenticates the user by checking if the provided `username` and `password` match any user in the database.
@@ -119,7 +119,7 @@
 
 ---
 
-#### 3. **POST /user/logout**
+#### 3. **POST /user/logout** {#logout}
 - **Function:** `userController.logout()`
 - **Description:**
     - This endpoint logs the user out by invalidating the current JWT token.
