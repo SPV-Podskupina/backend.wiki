@@ -16,7 +16,7 @@
 | `buy_cosmetic`       | Buy cosmetic       | `JWTCheck`       | `cosmetic_id`             | ❌
 | `get_top_balance`    | Get top users by balance | None         | `count`                   | ❌
 
-* Note: Verify age is as of now not yet implemented.
+*Note: Verify age is as of now not yet implemented.
 
 | **Legend**                                    |
 |-----------------------------------------------|
