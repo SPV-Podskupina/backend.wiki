@@ -7,5 +7,5 @@
 
 # [API calls](https://github.com/SPV-Podskupina/backend/wiki/API-Calls)
  - [User API calls](https://github.com/SPV-Podskupina/backend/wiki/User-api-calls)
- - Game API calls
+ - [Game API calls](https://github.com/SPV-Podskupina/backend/wiki/Game-API-calls)
  - Cosmetic API calls
