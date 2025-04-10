@@ -5,7 +5,7 @@
 | `register`           | Create a new user  | `verifyAge`, `uniqueUsername` | `username`, `password`, `mail`, `photo` | 🛠️
 | `login`              | Authenticate user  | None             | `username`, `password`    | 🛠️
 | `logout`             | Logout user        | JWTCheck         | None                      | 🛠️
-| `get     `           | Get user by id     | None             | `user_id`                 | ❓
+| `get`                | Get user by id     | None             | `user_id`                 | ❓
 | `get_all`            | Retrieve all users | None             | None                      | ❌
 | `update`             | Update user info   | `JWTCheck`       | `user_id`, `username`, `photo`, `mail`, `admin`, `balance` | ❓
 | `delete`             | Delete user        | `JWTCheck`       | `user_id`                 |❓
