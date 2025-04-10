@@ -1,4 +1,4 @@
 The API contains three database models:
- - User
+ - User 
  - Game
  - Cosmetic
