@@ -1,3 +1,5 @@
+# At a glance
+
 | **Function**         | **Description**    | **Middleware**   | **Parameters**            | **Implemented**        |
 |----------------------|--------------------|------------------|---------------------------|------------------------|
 | `register`           | Create a new user  | `verifyAge`, `uniqueUsername` | `username`, `password`, `mail`, `photo` | 🛠️
@@ -18,3 +20,12 @@
 🛠️ - Implemented and tested by developer
 ❓ - Implemented but not tested
 ❌ - Not implemented
+
+# In depth description
+
+** Coming soon **
+(2-5 bussiness days)
+<a><img src="https://github.com/user-attachments/assets/cc53bc66-04cc-4986-95a2-93416da0a91b" alt="Construction" width="25%"/></a>
+
+
+
