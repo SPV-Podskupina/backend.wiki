@@ -2,7 +2,7 @@
 
 | **Call**         | **Description**    | **Middleware**   | **Parameters**            | **Implemented**        |
 |----------------------|--------------------|------------------|---------------------------|------------------------|
-| [`register`](#register) | Create a new user  | `verifyAge`, `uniqueUsername` | `username`, `password`, `mail`, `photo` | 🛠️
+| [`register`](#register) | Create a new user  | `verifyAge`*, `uniqueUsername` | `username`, `password`, `mail`, `photo` | 🛠️
 | [`login`](#login)    | Authenticate user  | None             | `username`, `password`    | 🛠️
 | [`logout`](#logout)  | Logout user        | JWTCheck         | None                      | 🛠️
 | `get`                | Get user by id     | None             | `user_id`                 | ❓
@@ -15,6 +15,8 @@
 | `modify_balance`     | Modify balance     | `JWTCheck`       | `balance_amount`          | ❌
 | `buy_cosmetic`       | Buy cosmetic       | `JWTCheck`       | `cosmetic_id`             | ❌
 | `get_top_balance`    | Get top users by balance | None         | `count`                   | ❌
+
+* Note: Verify age is as of now not yet implemented.
 
 | **Legend**                                    |
 |-----------------------------------------------|
