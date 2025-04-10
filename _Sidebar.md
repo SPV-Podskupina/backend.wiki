@@ -2,3 +2,5 @@
 
 # [Database models](https://github.com/SPV-Podskupina/backend/wiki/Database-Models)
  - [User Model](https://github.com/SPV-Podskupina/backend/wiki/User-model)
+ - [Game Model](https://github.com/SPV-Podskupina/backend/wiki/Game-Model)
+ 
