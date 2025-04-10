@@ -39,38 +39,49 @@
     - `password` (string): The user's chosen password (hashed before saving).
     - `mail` (string): The user's email address.
     - `photo` (string, optional): Path to the user's profile picture (defaults to a placeholder if not provided).
-- **Returns:**
-    - **Success (201):**
-        ```json
-        {
-            "message": "Created user successfully",
-            "token": "<JWT_token>"
-        }
-        ```
-    - **Error (400):**
-        ```json
-        {
-            "message": "Please provide a username, password, and mail"
-        }
-        ```
-    - **Error (401):**
-        ```json
-        {
-            "message": "Username already taken",
-            "username": "<existing_username>"
-        }
-        ```
-    - **Error (500):**
-        ```json
-        {
-            "message": "Error when creating user",
-            "error": "<error_details>"
-        }
-        ```
+- **Example Request:**
+    ```bash
+    POST /user/register
+    Content-Type: application/json
+
+    {
+        "username": "john_doe",
+        "password": "password123",
+        "mail": "john@example.com",
+        "photo": "path/to/profile.jpg"
+    }
+    ```
+- **Example Response (Success - 201):**
+    ```json
+    {
+        "message": "Created user successfully",
+        "token": "<JWT_token>"
+    }
+    ```
+- **Example Response (Error - 400):**
+    ```json
+    {
+        "message": "Please provide a username, password, and mail"
+    }
+    ```
+- **Example Response (Error - 401):**
+    ```json
+    {
+        "message": "Username already taken",
+        "username": "john_doe"
+    }
+    ```
+- **Example Response (Error - 500):**
+    ```json
+    {
+        "message": "Error when creating user",
+        "error": "<error_details>"
+    }
+    ```
 
 ---
 
-#### 2. **POST /login**
+#### 2. **POST /user/login**
 - **Function:** `userController.login()`
 - **Description:**
     - This endpoint authenticates the user by checking if the provided `username` and `password` match any user in the database.
@@ -78,28 +89,37 @@
 - **Parameters:**
     - `username` (string): The username of the user.
     - `password` (string): The password of the user.
-- **Returns:**
-    - **Success (200):**
-        ```json
-        {
-            "token": "<JWT_token>",
-            "user": {
-                "user_id": "<user_id>",
-                "username": "<username>",
-                "mail": "<email>"
-            }
+- **Example Request:**
+    ```bash
+    POST /login
+    Content-Type: application/json
+
+    {
+        "username": "john_doe",
+        "password": "password123"
+    }
+    ```
+- **Example Response (Success - 200):**
+    ```json
+    {
+        "token": "<JWT_token>",
+        "user": {
+            "user_id": "<user_id>",
+            "username": "john_doe",
+            "mail": "john@example.com"
         }
-        ```
-    - **Error (401):**
-        ```json
-        {
-            "message": "Wrong username or password"
-        }
-        ```
+    }
+    ```
+- **Example Response (Error - 401):**
+    ```json
+    {
+        "message": "Wrong username or password"
+    }
+    ```
 
 ---
 
-#### 3. **POST /logout**
+#### 3. **POST /user/logout**
 - **Function:** `userController.logout()`
 - **Description:**
     - This endpoint logs the user out by invalidating the current JWT token.
@@ -111,21 +131,31 @@
         ```
         Authorization: Bearer <JWT_token>
         ```
-- **Returns:**
-    - **Success (200):**
-        ```json
-        {
-            "message": "Logged out user",
-            "user_id": "<user_id>"
-        }
-        ```
-    - **Error (403):**
-        ```json
-        {
-            "message": "Not logged in"
-        }
-        ```
+- **Example Request:**
+    ```bash
+    POST /logout
+    Authorization: Bearer <JWT_token>
+    ```
+- **Example Response (Success - 200):**
+    ```json
+    {
+        "message": "Logged out user",
+        "user_id": "<user_id>"
+    }
+    ```
+- **Example Response (Error - 403):**
+    ```json
+    {
+        "message": "Not logged in"
+    }
+    ```
 
+---
+
+### Notes:
+
+- **JWT Token:** The token is returned in the response body after successful login or registration. It must be included in the `Authorization` header as `Bearer <JWT_token>` for all authenticated requests.
+- The **Authorization header** should be included in the request for the `logout` endpoint to successfully log the user out by invalidating the JWT token.
 
 **Coming soon (2-5 bussiness days)**
 <a><img src="https://github.com/user-attachments/assets/cc53bc66-04cc-4986-95a2-93416da0a91b" alt="Construction" width="25%"/></a>
