@@ -16,10 +16,12 @@
 | `buy_cosmetic`       | Buy cosmetic       | `JWTCheck`       | `cosmetic_id`             | ❌
 | `get_top_balance`    | Get top users by balance | None         | `count`                   | ❌
 
-✅ - Implemented and fully tested
-🛠️ - Implemented and tested by developer
-❓ - Implemented but not tested
-❌ - Not implemented
+| **Legend**                                    |
+|-----------------------------------------------|
+|✅ - Implemented and fully tested             |
+|🛠️ - Implemented and tested by developer      |
+|❓ - Implemented but not tested               |
+|❌ - Not implemented                          |
 
 # In depth description
 
