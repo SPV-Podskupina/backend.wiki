@@ -158,6 +158,7 @@
 - The **Authorization header** should be included in the request for the `logout` endpoint to successfully log the user out by invalidating the JWT token.
 
 **Coming soon (2-5 bussiness days)**
+
 <a><img src="https://github.com/user-attachments/assets/cc53bc66-04cc-4986-95a2-93416da0a91b" alt="Construction" width="25%"/></a>
 
 
