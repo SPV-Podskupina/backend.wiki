@@ -158,7 +158,7 @@
         "message": "Not logged in"
     }
     ```
-- (**JWT related responses**)[https://github.com/SPV-Podskupina/backend/wiki/JWT-Related-responses]
+-  [**JWT related responses**](https://github.com/SPV-Podskupina/backend/wiki/JWT-Related-responses)
 ---
 
 ### Notes:
