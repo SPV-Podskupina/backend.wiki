@@ -70,7 +70,7 @@
         "message": "Please provide a username, password, and mail"
     }
     ```
-- **Example Response (Error - 401):** Will be changed to 409
+- **Example Response (Error - 409):**
     ```json
     {
         "message": "Username already taken",
@@ -152,7 +152,7 @@
         "user_id": "<user_id>"
     }
     ```
-- **Example Response (Error - 403):** Will be changed to 401
+- **Example Response (Error - 401):**
     ```json
     {
         "message": "Not logged in"
