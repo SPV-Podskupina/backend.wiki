@@ -158,7 +158,7 @@
         "message": "Not logged in"
     }
     ```
-
+- **JWT related responses**
 ---
 
 ### Notes:
