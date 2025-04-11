@@ -5,8 +5,8 @@
 | [`register`](#register) | Create a new user  | `verifyAge`*, `uniqueUsername` | `username`, `password`, `mail`, `photo` | 🛠️
 | [`login`](#login)    | Authenticate user  | None             | `username`, `password`    | 🛠️
 | [`logout`](#logout)  | Logout user        | JWTCheck         | None                      | 🛠️
-| `get`                | Get user by id     | None             | `user_id`                 | ❓
-| `get_all`            | Retrieve all users | None             | None                      | ❌
+| [`get`](#get)        | Get user by id     | None             | `user_id`                 | 🛠️
+| [`get_all`](#getall) | Retrieve all users | None             | None                      | 🛠️
 | `update`             | Update user info   | `JWTCheck`       | `user_id`, `username`, `photo`, `mail`, `admin`, `balance` | ❓
 | `delete`             | Delete user        | `JWTCheck`       | `user_id`                 |❓
 | `reset_password`     | Change password    | `JWTCheck`       | `old_password`, `new_password` | ❌
@@ -14,7 +14,7 @@
 | `remove_friend`      | Remove a friend    | `JWTCheck`       | `username`                | ❌
 | `modify_balance`     | Modify balance     | `JWTCheck`       | `balance_amount`          | ❌
 | `buy_cosmetic`       | Buy cosmetic       | `JWTCheck`       | `cosmetic_id`             | ❌
-| `get_top_balance`    | Get top users by balance | None         | `count`                   | ❌
+| [`get_top_balance`](#get_top_balance)| Get top users by balance | None         | `count`                   | 🛠️
 
 *Note: Verify age is as of now not yet implemented.
 
@@ -160,6 +160,127 @@
     ```
 -  [**JWT related responses**](https://github.com/SPV-Podskupina/backend/wiki/JWT-Related-responses)
 ---
+
+<a id="get" style="display:none;"></a>
+
+---
+
+#### 4. **GET /users/:id**
+- **Function:** `userController.show()`
+- **Description:**
+    - This endpoint retrieves the details of a specific user based on their `id`.
+    - It populates the `cosmetics` and `friends` fields of the user for a complete profile.
+- **Parameters:**
+    - `id` (string): The unique identifier of the user.
+- **Example Request:**
+    ```bash
+    GET /users/user_id_1
+    ```
+- **Example Response (Success - 200):**
+    ```json
+    {
+        "_id": "user_id_1",
+        "username": "john_doe",
+        "balance": 100,
+        "cosmetics": [...],
+        "friends": [...]
+    }
+    ```
+- **Example Response (Error - 404):**
+    ```json
+    {
+        "message": "No such user"
+    }
+    ```
+- **Example Response (Error - 500):**
+    ```json
+    {
+        "message": "Error when getting user.",
+        "error": "<error_details>"
+    }
+    ```
+
+<a id="getall" style="display:none;"></a>
+
+---
+
+#### 5. **GET /users**
+- **Function:** `userController.list()`
+- **Description:**
+    - This endpoint retrieves a list of all users.
+    - It populates the `cosmetics` and `friends` fields of each user for a complete profile.
+- **Example Request:**
+    ```bash
+    GET /users
+    ```
+- **Example Response (Success - 200):**
+    ```json
+    [
+        {
+            "_id": "user_id_1",
+            "username": "john_doe",
+            "balance": 100,
+            "cosmetics": [...],
+            "friends": [...]
+        },
+        {
+            "_id": "user_id_2",
+            "username": "jane_doe",
+            "balance": 200,
+            "cosmetics": [...],
+            "friends": [...]
+        }
+    ]
+    ```
+- **Example Response (Error - 500):**
+    ```json
+    {
+        "message": "Error getting users",
+        "error": "<error_details>"
+    }
+    ```
+
+<a id="get_top_balance" style="display:none;"></a>
+
+---
+
+#### 13. **GET /users/get_top_balance/:count**
+- **Function:** `userController.getTopBalance()`
+- **Description:**
+    - This endpoint retrieves a list of the top `count` users sorted by their `balance` in descending order.
+- **Parameters:**
+    - `count` (integer): The number of top users to retrieve.
+- **Example Request:**
+    ```bash
+    GET /users/get_top_balance/5
+    ```
+- **Example Response (Success - 200):**
+    ```json
+    [
+        {
+            "_id": "user_id_1",
+            "username": "john_doe",
+            "balance": 1000,
+            "cosmetics": [...],
+            "friends": [...]
+        },
+        {
+            "_id": "user_id_2",
+            "username": "jane_doe",
+            "balance": 800,
+            "cosmetics": [...],
+            "friends": [...]
+        }
+    ]
+    ```
+- **Example Response (Error - 500):**
+    ```json
+    {
+        "message": "Error getting users.",
+        "error": "<error_details>"
+    }
+    ```
+
 
 ### Notes:
 
