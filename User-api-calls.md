@@ -179,11 +179,18 @@
 - **Example Response (Success - 200):**
     ```json
     {
-        "_id": "user_id_1",
-        "username": "john_doe",
-        "balance": 100,
-        "cosmetics": [...],
-        "friends": [...]
+       "_id": "67fe82fe89f1f15e6a02e757",
+       "username": "john_doe",
+       "password": <password_hash>,
+       "picture_path": "default",
+       "joined": "2025-04-15T16:02:06.972Z",
+       "admin": false,
+       "balance": 1000,
+       "border": null,
+       "banner": null,
+       "cosmetics": [...],
+       "friends": [...],
+       "__v": 0
     }
     ```
 - **Example Response (Error - 404):**
@@ -219,14 +226,26 @@
         {
             "_id": "user_id_1",
             "username": "john_doe",
-            "balance": 100,
+            "password": <password_hash>,
+            "picture_path": "default",
+            "joined": "2025-04-15T16:02:06.972Z",
+            "admin": false,
+            "balance": 1000,
+            "border": null,
+            "banner": null,
             "cosmetics": [...],
             "friends": [...]
         },
         {
             "_id": "user_id_2",
             "username": "jane_doe",
-            "balance": 200,
+            "password": <password_hash>,
+            "picture_path": "default",
+            "joined": "2025-04-15T16:02:06.972Z",
+            "admin": false,
+            "balance": 800,
+            "border": null,
+            "banner": null,
             "cosmetics": [...],
             "friends": [...]
         }
@@ -256,18 +275,30 @@
     ```
 - **Example Response (Success - 200):**
     ```json
-    [
+[
         {
             "_id": "user_id_1",
             "username": "john_doe",
+            "password": <password_hash>,
+            "picture_path": "default",
+            "joined": "2025-04-15T16:02:06.972Z",
+            "admin": false,
             "balance": 1000,
+            "border": null,
+            "banner": null,
             "cosmetics": [...],
             "friends": [...]
         },
         {
             "_id": "user_id_2",
             "username": "jane_doe",
+            "password": <password_hash>,
+            "picture_path": "default",
+            "joined": "2025-04-15T16:02:06.972Z",
+            "admin": false,
             "balance": 800,
+            "border": null,
+            "banner": null,
             "cosmetics": [...],
             "friends": [...]
         }
