@@ -9,6 +9,8 @@ User {
   email: String;
   admin: Boolean;
   balance: Number;
+  border: ObjectID;
+  banner: ObjectID;
   cosmetics: [ ObjectID ];
   friends: [ ObjectID ];
 }
@@ -25,5 +27,7 @@ User {
 | `email`       | The user's email address, used for account verification, password recovery, notifications, and other system communications.                      | N/A |
 | `admin`       | A boolean value indicating whether the user has administrator privileges.                                                                        | `false`                |
 | `balance`     | The user's balance of virtual currency, used for playing games or purchasing cosmetics.                                                         | `0`                    |
+| `border`      | Currently equiped border | `null`
+| `banner`      | Currently equiped banner | `null`
 | `cosmetics`   | An array of ObjectIDs representing the cosmetic items owned by the user. Cosmetics are non-functional items that enhance the user's profile and appear in games. | Empty array `[]`       |
 | `friends`     | An array of ObjectIDs representing other users who are friends with this user. The user can add, remove, and interact with friends.              | Empty array `[]`       |
