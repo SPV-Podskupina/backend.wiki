@@ -165,7 +165,7 @@
 
 ---
 
-#### 4. **GET /users/:id**
+#### 4. **GET /user/:id**
 - **Function:** `userController.show()`
 - **Description:**
     - This endpoint retrieves the details of a specific user based on their `id`.
@@ -211,7 +211,7 @@
 
 ---
 
-#### 5. **GET /users**
+#### 5. **GET /user**
 - **Function:** `userController.list()`
 - **Description:**
     - This endpoint retrieves a list of all users.
@@ -263,7 +263,7 @@
 
 ---
 
-#### 13. **GET /users/get_top_balance/:count**
+#### 13. **GET /user/get_top_balance/:count**
 - **Function:** `userController.getTopBalance()`
 - **Description:**
     - This endpoint retrieves a list of the top `count` users sorted by their `balance` in descending order.
